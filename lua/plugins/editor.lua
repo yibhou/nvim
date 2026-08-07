@@ -98,13 +98,6 @@ return {
       },
     },
   },
-  -- https://github.com/karb94/neoscroll.nvim
-  {
-    "karb94/neoscroll.nvim",
-    opts = {
-      performance_mode = false,
-    },
-  },
   -- https://github.com/jake-stewart/multicursor.nvim
   {
     "jake-stewart/multicursor.nvim",
